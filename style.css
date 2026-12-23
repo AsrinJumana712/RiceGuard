@@ -1,0 +1,82 @@
+/* Main page */
+.block-container {
+  max-width: 1150px;
+  padding-top: 2.5rem;
+  padding-bottom: 2rem;
+}
+
+/* Application header */
+.main-title {
+  color: #245536;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.subtitle {
+  color: #718078;
+  font-size: 15px;
+  margin-bottom: 18px;
+}
+
+/* Section headings */
+.section-title {
+  color: #245536;
+  font-size: 22px;
+  font-weight: 650;
+  margin-bottom: 10px;
+}
+
+/* Prediction result */
+.result-box {
+  background: #eaf4eb;
+  border-left: 4px solid #38834b;
+  padding: 15px 18px;
+  border-radius: 8px;
+  margin: 10px 0;
+}
+
+.result-label {
+  color: #555555;
+  font-size: 15px;
+}
+
+.result-name {
+  color: #245536;
+  font-size: 25px;
+  font-weight: 700;
+}
+
+/* Confidence metric cards */
+div[data-testid="stMetric"] {
+  background: #f5f7f5;
+  border: 1px solid #e0e5e0;
+  border-radius: 9px;
+  padding: 13px 16px;
+}
+
+div[data-testid="stMetricLabel"] {
+  font-size: 14px;
+}
+
+div[data-testid="stMetricValue"] {
+  font-size: 25px;
+}
+
+/* General text */
+.stMarkdown p {
+  font-size: 15px;
+}
+
+/* Top 3 prediction cards */
+div[data-testid="stVerticalBlockBorderWrapper"] {
+  border-radius: 10px;
+  border-color: #dde7de;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  color: #89938c;
+  font-size: 13px;
+  padding: 12px;
+}
